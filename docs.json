@@ -1,0 +1,27 @@
+{
+  "name": "Bathroom planning notes",
+  "description": "Plain-language planning notes for a bathroom renovation in Newcastle and the Hunter.",
+  "sidebar": [
+    {
+      "group": "Planning",
+      "pages": [
+        {
+          "title": "Start here",
+          "href": "/"
+        },
+        {
+          "title": "A simple ventilation check for an older bathroom",
+          "href": "/ventilation-check"
+        },
+        {
+          "title": "Choosing a vanity size without blocking the room",
+          "href": "/vanity-size"
+        },
+        {
+          "title": "A storage audit for a bathroom that never looks tidy",
+          "href": "/storage-audit"
+        }
+      ]
+    }
+  ]
+}
